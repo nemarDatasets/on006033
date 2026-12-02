@@ -1,37 +1,39 @@
 {
-  "Name": "Synchronous EEG and fMRI dataset on inner speech",
-  "BIDSVersion": "1.7.0",
-  "HEDVersion": "8.3.0",
-  "DatasetType": "raw",
+  "Acknowledgements": "We thank the participants and research staff involved in data collection. We would also like to thank the Umeå Center for Functional Brain Imaging (UFBI) for giving us access to their facilities and for supporting us in this endeavor.",
   "Authors": [
     "Foteini Simistira Liwicki"
   ],
-  "License": "CC0",
+  "BIDSVersion": "1.7.0",
+  "DatasetDOI": "10.82901/nemar.on006033",
+  "DatasetType": "raw",
+  "EthicsApprovals": [
+    "The study was approved by the Swedish Ethical Review Authority (Etikprövning myndigheden, ID: 2023-05177-01) (https://etikprovningsmyndigheten.se/) in accordance with the Swedish Ethical Review Act (SFS 2003:460). "
+  ],
   "Funding": [
     "Kompetensutveckling till professor, Lulea University of Technology, Sweden [LTU-154-2023]",
     "Labbfonden Medel för infrastruktur vid Luleå tekniska universitet, 2023 [LTU-4908-2022]",
     "Kempe Foundation, Sweden [JCSMK23-0102]"
   ],
-  "Acknowledgements": "We thank the participants and research staff involved in data collection.",
-  "HowToAcknowledge": "Please cite: [Your Publication or DOI]",
-  "ReferencesAndLinks": [
-    " https://your-lab-website.com"
-  ],
-  "DatasetDOI": "10.82901/nemar.on006033",
   "GeneratedBy": [
     {
+      "Description": "BIDS conversion of EEG data.",
       "Name": "MNE-BIDS",
-      "Version": "0.12",
-      "Description": "BIDS conversion of EEG data."
+      "Version": "0.12"
     }
+  ],
+  "HEDVersion": "8.3.0",
+  "HowToAcknowledge": "Please cite: \nSimistira Liwicki F, Saini R, Chakladar DD, Rakesh S, Gupta V, Eriksson J, Liwicki M. Simultaneous electroencephalography (EEG) and functional magnetic resonance imaging (fMRI) data during an inner speech task. Data in Brief. 2025 Nov 12:112258.",
+  "License": "CC0",
+  "Name": "Synchronous EEG and fMRI dataset on inner speech",
+  "ReferencesAndLinks": [
+    "https://www.ltu.se/luleauniversityoftechnology/research/researchsubjects/machinelearning/researchareas/healthintelligence"
   ],
   "SourceDatasets": [
     {
-      "DOI": "doi:10.18112/openneuro.ds006033.v1.0.1"
+      "DOI": "doi:10.18112/openneuro.ds006033.v1.0.2",
+      "URL": "https://openneuro.org/datasets/ds006033/versions/1.0.2",
+      "Version": "1.0.2"
     }
   ],
-  "EthicsApprovals": [
-    "The study was approved by the Swedish Ethical Review Authority (Etikprövning myndigheden, ID: 2023-05177-01) (https://etikprovningsmyndigheten.se/) in accordance with the Swedish Ethical Review Act (SFS 2003:460). "
-  ],
-  "Version": "1.0.0"
+  "Version": "2.0.0"
 }
