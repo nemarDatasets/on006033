@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "Synchronous EEG and fMRI dataset on inner speech",
-  "description": "This dataset contains simultaneous EEG and fMRI recordings from participants performing an inner speech task, in which eight words were presented in random order and repeated across trials. Data were acquired with a 3T MRI scanner and a 64-channel BrainProducts EEG system in three subjects across two sessions each. EEG data include pulse artifact removal and are organized in BIDS format.",
-  "methods_description": "Simultaneous EEG-fMRI was acquired using a 3T MRI scanner and a 64-channel BrainProducts EEG system (5000 Hz sampling), with fMRI TR of 2 s. Each trial comprised a 2 s fixation, 2 s word stimulus display, and 12 s rest; 8 words were each repeated 40 times in random order. Pulse artifacts were removed with BrainVision Analyzer.",
+  "description": "This dataset contains simultaneous EEG and fMRI recordings from three participants, each scanned in two sessions, during an inner speech task. Participants silently produced eight words presented in random order, each repeated 40 times. The EEG data have been preprocessed to remove pulse artifacts and are organized in BIDS format alongside the functional MRI data.",
+  "methods_description": "Data were acquired with a 3T MRI scanner (fMRI TR = 2 s) and a 64-channel BrainProducts EEG system sampled at 5000 Hz. Each trial consisted of a 2 s fixation, a 2 s stimulus display, and a 12 s rest. Pulse artifacts were removed from the EEG using BrainVision Analyzer.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -21,6 +21,15 @@
     },
     {
       "term": "inner speech"
+    },
+    {
+      "term": "imagined speech"
+    },
+    {
+      "term": "covert speech"
+    },
+    {
+      "term": "speech imagery"
     },
     {
       "term": "Electroencephalography",
@@ -45,21 +54,21 @@
       "relation_type": "IsDescribedBy"
     },
     {
-      "identifier": "10.18112/openneuro.ds006033.v1.0.1",
+      "identifier": "10.18112/openneuro.ds006033.v1.0.2",
       "identifier_type": "DOI",
       "relation_type": "IsDerivedFrom"
     }
   ],
   "funding_references": [
     {
-      "funder_name": "Luleå University of Technology",
+      "funder_name": "Lulea University of Technology",
       "award_number": "LTU-154-2023",
       "award_title": "Kompetensutveckling till professor"
     },
     {
-      "funder_name": "Luleå University of Technology",
+      "funder_name": "Lulea University of Technology",
       "award_number": "LTU-4908-2022",
-      "award_title": "Labbfonden Medel för infrastruktur vid Luleå tekniska universitet"
+      "award_title": "Labbfonden Medel för infrastruktur vid Luleå tekniska universitet, 2023"
     },
     {
       "funder_name": "Kempe Foundation",
@@ -86,5 +95,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "86e4437738f06e03c3464a9599b85a8807c23c211f9e94be855b26a4e6589b28"
+  "source_hash": "921ee19aa25fba658bd3a16d8770913eb4c8be2fb72b4d4860125e4aed2fa02a"
 }
